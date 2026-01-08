@@ -26,3 +26,6 @@ Download `Roblox Helper Tool.exe` and run it.
 
 Not public.
 
+⬇ Download
+Go to the Releases section to download the latest version.
+
